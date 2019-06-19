@@ -35,6 +35,7 @@ These will be generated on the first time running `Xmr-Stak` by NHM. These are f
 
 Since NHM is using JSON templates to create `Xmr-Stak` configs, only adjust the "template" files. E.g. a template file will look like `cached_CryptoNightR_NVIDIA.json`.
 
+In the template file there will be a section, where you can modify values for each device. ONLY edit `CachedConfig` section, otherwise the settings will be rewritten by default values.
 ```
 {
   "DeviceUUIDs": [
