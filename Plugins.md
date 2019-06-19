@@ -32,10 +32,27 @@ To sum it all, the MinerPluginToolkitV1 is a project with helper functionalities
 
 <h2 id="listOfPlugins">List of Included Plugins</h2>
 
-<h3>All Devices</h3>
+### All devices
 
-<h3>NVIDIA and AMD</h3>
+* [Xmr-Stak](https://github.com/nicehash/NiceHashMinerLegacy/wiki/Xmr-Stak)
 
-<h3>NVIDIA</h3> 
+### NVIDIA and AMD
 
-<h3>AMD</h3>
+* BMiner
+* ClaymoreDual
+* GMiner
+* Phoenix
+
+### NVIDIA
+
+* NBMiner
+* T-Rex
+* TTMiner
+
+### AMD
+
+* TeamRedMiner
+
+### CPU
+
+* /
