@@ -34,8 +34,8 @@ To sum it all, the MinerPluginToolkitV1 is a project with helper functionalities
 
 <h3>All Devices</h3>
 
-<h3>AMD and NVIDIA</h3>
-
-<h3>AMD</h3>
+<h3>NVIDIA and AMD</h3>
 
 <h3>NVIDIA</h3> 
+
+<h3>AMD</h3>
