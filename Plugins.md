@@ -9,7 +9,7 @@
 <h1 id="benefits"> What are the benefits?</h1>
 <ul>
 <li>Plugin implementation allows easier tweaking for advanced users like changing ExtraLaunchParameters, SystemEnvironmentVariables and settings that are miner specific (some miners have special settings).</li>
-<li>Adding the new miners or just updating old ones was never so easy, as now with the <a href="../tree/master-next-documentation/src/Miners/MinerPlugin">MinerPlugin</a> and the <a href="../tree/master-next-documentation/src/Miners/MinerPluginToolkitV1">MinerPluginToolkitV1</a>.</li>
+<li>Adding the new miners or just updating old ones was never so easy, as now with the <a href="../tree/master-next/src/Miners/MinerPlugin">MinerPlugin</a> and the <a href="../tree/master-next/src/Miners/MinerPluginToolkitV1">MinerPluginToolkitV1</a>.</li>
 </ul>
 <h1 id="plugin"> What is a Plugin?</h1>
 <p>A plugin is a module that connects with main program to bring additional features. In most cases we are talking about Miner Plugins, but there are also Background Service Plugins. We know integrated and external plugins.
