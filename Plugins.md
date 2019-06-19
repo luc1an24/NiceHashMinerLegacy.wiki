@@ -32,6 +32,8 @@ To sum it all, the MinerPluginToolkitV1 is a project with helper functionalities
 
 <h2 id="listOfPlugins">List of Included Plugins</h2>
 
+## Miner Plugins
+
 ### All devices
 
 * [Xmr-Stak](https://github.com/nicehash/NiceHashMinerLegacy/wiki/Xmr-Stak)
@@ -58,3 +60,9 @@ To sum it all, the MinerPluginToolkitV1 is a project with helper functionalities
 ### CPU
 
 * /
+
+## Background Services
+
+* Ethlargement Pill
+
+
