@@ -35,4 +35,37 @@ These will be generated on the first time running `Xmr-Stak` by NHM. These are f
 
 Since NHM is using JSON templates to create `Xmr-Stak` configs, only adjust the "template" files. E.g. a template file will look like `cached_CryptoNightR_NVIDIA.json`.
 
+```
+{
+  "DeviceUUIDs": [
+    "GPU-d97bdb7c-4155-9124-31b7-4743e16d3ac0",
+    "GPU-b7428649-2ac2-dc40-d330-d1599eda8505"
+  ],
+  "CachedConfig": {
+    "gpu_threads_conf": [
+      {
+        "index": 0,
+        "threads": 4,
+        "blocks": 152,
+        "bfactor": 6,
+        "bsleep": 25,
+        "affine_to_cpu": false,
+        "sync_mode": 3,
+        "mem_mode": 1
+      },
+      {
+        "index": 1,
+        "threads": 4,
+        "blocks": 80,
+        "bfactor": 6,
+        "bsleep": 25,
+        "affine_to_cpu": false,
+        "sync_mode": 3,
+        "mem_mode": 1
+      }
+    ]
+  }
+}
+```
+
 The template files all have instructions on how the values can be tweaked.
