@@ -13,7 +13,7 @@ Intensity is tweaked through the config files, elaborated in the next section. F
 ## Config
 
 In the `miner_plugins\xmr-stak\configs` directory
-```bash
+```
 ├───bins
 ├───configs
 └───internals
