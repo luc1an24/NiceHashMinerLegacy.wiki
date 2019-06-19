@@ -30,4 +30,4 @@ These two files are backbone for any Miner Plugin, while Background Service Plug
 MinerPluginToolkitV1 allows developer to use Configs, Extra Launch Parameters, different interfaces and a lot of helper classes. It is also home to MinerBase, supporting all basic actions like Start/Stop mining, Start benchmarking, retreive data from API, create command line, etc.
 To sum it all, the MinerPluginToolkitV1 is a project with helper functionalities that can be used to easly implement your plugin.</p>
 
-<h1 id="listOfPlugins">List of Included Plugins</h1>
+<h2 id="listOfPlugins">List of Included Plugins</h2>
