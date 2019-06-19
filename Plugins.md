@@ -1,5 +1,3 @@
-<h1 id="pluginsHome">PLUGINS</h1>
-
 <ul>
 <li><a href="#introduction">Introduction</a></li>
 <li><a href="#benefits">What are the benefits?</a></li>
