@@ -5,7 +5,7 @@
 <li><a href="#toolkit">What is MinerPluginToolkitV1 used for?</a></li>
 </ul>
 <h1 id="introduction"> Introduction</h1>
-<p>Miners folder is home to all Plugins, Plugin interfaces and their helpers.</p>
+<p><a href="../tree/master-next/src/Miners">Miners folder</a> is home to all Plugins, Plugin interfaces and their helpers.</p>
 <h1 id="benefits"> What are the benefits?</h1>
 <ul>
 <li>Plugin implementation allows easier tweaking for advanced users like changing ExtraLaunchParameters, SystemEnvironmentVariables and settings that are miner specific (some miners have special settings).</li>
