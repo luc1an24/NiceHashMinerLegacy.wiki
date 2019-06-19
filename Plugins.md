@@ -45,12 +45,14 @@ To sum it all, the MinerPluginToolkitV1 is a project with helper functionalities
 
 ### NVIDIA
 
+* CCMiner
 * NBMiner
 * T-Rex
 * TTMiner
 
 ### AMD
 
+* SGMiner
 * TeamRedMiner
 
 ### CPU
