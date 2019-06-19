@@ -31,3 +31,11 @@ MinerPluginToolkitV1 allows developer to use Configs, Extra Launch Parameters, d
 To sum it all, the MinerPluginToolkitV1 is a project with helper functionalities that can be used to easly implement your plugin.</p>
 
 <h2 id="listOfPlugins">List of Included Plugins</h2>
+
+<h3>All Devices</h3>
+
+<h3>AMD and NVIDIA</h3>
+
+<h3>AMD</h3>
+
+<h3>NVIDIA</h3> 
