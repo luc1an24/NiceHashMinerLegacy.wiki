@@ -25,7 +25,7 @@
   <p>Use of additional features like Configs and Extra Launch Parameters</p>
   <p>Access to usefull <a href="../tree/master-next/src/Miners/MinerPluginToolkitV1/Interfaces">interfaces</a> providing features like checking for missing files, device cross referencing, initializing internal settings, etc.</p>
 </td>
-  <td>If something changes the plugin will be broken and developer will need to fix it.- Check with Stanko Again!</td> 
+  <td>The current API is not final and might change in the future.</td> 
 </tr>
 </table> 
 <br>
